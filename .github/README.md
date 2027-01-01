@@ -100,6 +100,8 @@ TF_VAR_enable_organizations=true  # only if you're in AWS Organizations
 
 ## Quick start (local)
 
+Before applying, review the [cost considerations](#cost-considerations) and [cleanup](#cleanup). The example provisions billable AWS resources. Confirm the target account and region, and review the plan before applying. Back up any data you need before cleanup.
+
 ```bash
 cd terraform
 terraform init
